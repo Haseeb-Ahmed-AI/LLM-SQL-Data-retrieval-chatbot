@@ -32,19 +32,16 @@ A full-stack web application that converts plain English questions into SQL quer
 ## Quick Start
 
 ### 1. Clone or Download the Project
-
 ```bash
 cd POC\ SQL
 ```
 
 ### 2. Install Dependencies
-
 ```bash
 pip install -r requirements.txt
 ```
 
 ### 3. Create Environment File
-
 Create `backend/.env` with your OpenAI API key:
 
 ```
@@ -52,9 +49,7 @@ OPENAI_API_KEY=sk-your-api-key-here
 ```
 
 ### 4. Seed the Database
-
 This creates `backend/patients.db` with 500 realistic patient records:
-
 ```bash
 python backend/seed.py
 ```
@@ -64,21 +59,16 @@ Expected output:
 ✓ Database seeded successfully with 500 patient records!
 ✓ Database file: backend/patients.db
 ```
-
 ### 5. Start the Backend
-
 In one terminal, start the FastAPI server:
-
 ```bash
 uvicorn backend.main:app --reload
 ```
 
 Backend will be available at: **http://localhost:8000**
-
 Health check: http://localhost:8000/health
 
 ### 6. Open the Frontend
-
 In your browser, open the frontend file in one of these ways:
 
 **Option A: VS Code Live Server (Recommended)**
@@ -97,16 +87,13 @@ python -m http.server 5500
 ```
 
 ### 7. Start Querying!
-
 The frontend is now ready at http://localhost:5500 (or whatever port your live server uses).
-
 Type a question like:
 - "Show all male smokers over 40"
 - "Unemployed patients with diabetes in Karachi"
 - "PhD educated women earning over 50000"
 
 Click **Run Query** and see the results instantly!
-
 ## Screenshots
 
 ### 1. Application Startup
@@ -168,7 +155,6 @@ The application uses a single table: **patients**
 - **BMI**: Realistic range between 18-40
 
 ## API Endpoints
-
 ### GET /schema
 Returns the database schema for reference.
 
